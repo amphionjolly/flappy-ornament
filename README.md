@@ -8,6 +8,17 @@ get yourself the pcb printed and assembled (printing and pcba). give power to th
 ## extra requirement
 a cmos oled ic of 0.96 inch is required as the screen, which should be connected to the 4 pin connector J2. the best model is for this is "SSD1306" . it isnt mentioned or added in the schematic or pcb directly as this is a *external* requirement. 
 
+#images
+
+schematic
+https://cdn.hackclub.com/01a2aa7f-7d7c-7588-8917-27ad4b6f9656/image.png
+
+pcb dev
+https://cdn.hackclub.com/01a2aa7f-7d7c-7588-8917-27ad4b6f9656/image.png
+
+pcb view
+https://cdn.hackclub.com/01a2aa7f-7d7c-7588-8917-27ad4b6f9656/image.png
+
 ## bom
 [https://github.com/amphionjolly/flappy-ornament/bom.csv]
 
